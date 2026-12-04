@@ -11,7 +11,7 @@
       bqn386
       geist-font
       inter
-      ioskeley-mono.normal-NF
+      ioskeley-mono.nf
       maple-mono.variable
       nerd-fonts.jetbrains-mono
       noto-fonts

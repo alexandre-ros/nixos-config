@@ -1,11 +1,6 @@
-{ inputs, config, pkgs-unstable, ... }: 
+{ config, pkgs-unstable, ... }: 
 
 {
-  # programs.noctalia only available on HM 26.11+ (unstable)
-  imports = [
-    "${inputs.home-manager-unstable}/modules/programs/noctalia/default.nix"
-  ];
-  
   programs.noctalia = {
     enable = true;
     package = pkgs-unstable.noctalia;

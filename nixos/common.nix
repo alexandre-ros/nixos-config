@@ -31,7 +31,7 @@
     efiSupport = true;
     device = "nodev";
     gfxmodeEfi = "1024x768,auto";
-    configurationLimit = 20;
+    configurationLimit = 3;
   };
 
   # Display Manager and Niri 

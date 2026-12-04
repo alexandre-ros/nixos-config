@@ -1,11 +1,4 @@
-{ inputs, ... }:
-
 {
-  # wayland.WindowManager.niri only available on HM 26.11+
-  imports = [
-    "${inputs.home-manager-unstable}/modules/services/window-managers/niri.nix"
-  ];
-
   wayland.windowManager.niri = {
     enable = true;
     checkConfig = true;
