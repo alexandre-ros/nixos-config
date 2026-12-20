@@ -118,7 +118,6 @@
 
   # Printing and scanning
   hardware.sane.enable = true;
-  hardware.sane.extraBackends = [pkgs.hplipWithPlugin];
   services.ipp-usb.enable = true;
   services.printing.enable = true;
 
